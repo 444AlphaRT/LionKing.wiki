@@ -14,7 +14,7 @@
 
 ## 📄 מסמך הרכיבים הרשמיים
 המסמך המלא נמצא כאן:
-👉 
+👉 https://github.com/444AlphaRT/LionKing/wiki
 ---
 
 ![81x1-7zDMsL _AC_UF1000,1000_QL80_](https://github.com/user-attachments/assets/d8125957-f24c-4358-8682-6af9bd5863c1)
